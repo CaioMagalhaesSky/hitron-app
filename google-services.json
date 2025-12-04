@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413882147487",
+    "project_id": "hitron-app",
+    "storage_bucket": "hitron-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413882147487:android:5f0b20c934d86f3f2b78aa",
+        "android_client_info": {
+          "package_name": "com.caio.skywalker.onlyonehitronapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaIcCgtSlIFk2OrgWqWT2zbKF6oGMk53g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
